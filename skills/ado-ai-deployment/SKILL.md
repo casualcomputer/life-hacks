@@ -9,16 +9,19 @@ Use the user's notes and any supplied work item or project template. Return the 
 
 ## Azure DevOps task
 
-- **Title** — Start with a verb. Name the deliverable and environment when it matters.
-- **Description** — Use one to three sentences for the outcome, scope, and reason the work matters. Name the model, service, client, or environment when it affects delivery.
-- **Done when** — Give one to three observable checks. Match the scope of the task. Use the project's acceptance criteria field when provided. Use the team's terminology and template where available.
-- **Dependency** — Add one line when a known approval, handoff, or prerequisite affects progress. State what it prevents.
+- **Title** — Start with a verb and name the deliverable. Include the environment when it affects scope.
+- **Description** — Write for the IT project manager. Use up to four short lines, one per applicable label.
+  - **Scope** — State what needs to be delivered and, if useful, why.
+  - **Completed** — State the confirmed result or milestone reached. Use “Not started” only when confirmed and omit this line when progress is unknown.
+  - **Remaining** — State the work or verification still needed. Include a dependency or decision here when it affects delivery.
+  - **Expected completion** — Give the supplied target date, time remaining, or estimate range. Label an estimate and keep any condition that affects it. Distinguish work effort from elapsed time. Use “Estimate pending” when timing is relevant and unavailable.
+- Include a separate acceptance criteria field only when requested or required by the project template. Use one to three observable checks.
 
-Default to one task. Split work when deliverables can be assigned, verified, or scheduled independently. Keep implementation steps, commands, logs, and tuning details in linked technical material when supplied. Retain a technical constraint when it changes scope or the definition of done.
+Default to one task. Split work when deliverables can be assigned, verified, or scheduled independently. Keep the Description focused on what affects delivery. Link to supplied technical material for commands, logs, and configuration details. Include a technical constraint in the Description when it changes scope, progress, or timing.
 
 ## Project manager update
 
-Write two to four sentences or short bullets. Lead with confirmed progress and its effect on delivery. State the next milestone or verification step. Include a blocker, decision needed, or schedule impact only when known and relevant. Use dates and owners from the notes. For an existing task comment, focus on what changed since the last update.
+Write two to four sentences or short bullets. Lead with confirmed progress and its effect on delivery. State the next milestone or verification step and include its expected timing when available. Include a blocker, decision needed, or schedule impact only when known and relevant. Use dates and owners from the notes. For an existing task comment, focus on what changed since the last update.
 
 ## Accuracy and scope
 
@@ -26,18 +29,17 @@ Distinguish a targeted fix from broader release readiness. Preserve what was tes
 
 ## Example
 
-Input — A streamed tool-call error was fixed for the IDE client. Requests near the context limit still fail. Multi-user validation is pending.
+Input — The IDE tool-call error is fixed. Large requests still fail near the supported limit. Fixing and retesting is estimated to take one working day.
 
 **Title**  
-Verify inference requests near the context limit
+Fix failures on large IDE requests
 
-**Description**  
-Investigate the remaining failures near the context limit so IDE users can work with larger prompts reliably.
+**Description**
 
-**Done when**
-
-- A request within the supported limit completes end to end in the IDE.
-- A request beyond the limit returns a clear error in the IDE.
+- **Scope** — Make large IDE requests work reliably within the supported limit.
+- **Completed** — Fixed the IDE tool-call error.
+- **Remaining** — Fix the near-limit failures and verify that large requests complete in the IDE.
+- **Expected completion** — Estimated one working day to fix and retest.
 
 **PM update**  
-The streamed tool-call error in the IDE has been fixed. Requests near the context limit still fail, and multi-user validation is pending. Next, verify the context-limit behavior in the IDE.
+The IDE tool-call error is fixed. Fixing and retesting the remaining large-request issue is estimated to take one working day.
