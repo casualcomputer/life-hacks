@@ -15,9 +15,17 @@ Use the user's notes and any supplied work item or project template. Return the 
 
 Default to one task. Split work when deliverables can be assigned, verified, or scheduled independently. Keep the Description focused on what affects delivery. Link to supplied technical material for commands, logs, and configuration details. Include a technical constraint in the Description only when it defines the scope.
 
-## Project manager update
+## Progress update for the project manager
 
-When asked for a status update, write two to four sentences or short bullets separate from the Azure DevOps Description. Lead with confirmed progress and its effect on delivery. State the next milestone or verification step and include its expected timing when available. Label estimates and retain any dependencies that affect timing. Include a blocker, decision needed, or schedule impact only when known and relevant. Use dates and owners from the notes. For an existing task comment, focus on what changed since the last update.
+When asked for a progress update or work item comment, write a short, paste-ready update separate from the Azure DevOps Description. Use one brief bullet per applicable label, in this order.
+
+- **Activities** — Summarize the work performed during the reporting period.
+- **Completed** — State the result delivered or verified. Use Activities and Completed together when each adds useful information. If they would repeat the same fact, keep Completed.
+- **Remaining** — State what is still open or needs verification.
+- **Blockers** — Include only known blockers. State what is needed and what it prevents. Mention a decision or schedule impact when relevant.
+- **Next steps** — State the immediate action and include the estimated effort or target date when supplied. Label estimates and retain conditions that affect timing.
+
+Use confirmed facts from the notes. Omit labels with no useful information. For an existing task comment, focus on changes since the last update.
 
 ## Accuracy and scope
 
@@ -33,5 +41,8 @@ Fix failures on large IDE requests
 **Description**  
 Resolve failures on large IDE requests so developers can use the full supported input limit.
 
-**PM update**  
-The IDE tool-call error is fixed. Fixing and retesting the remaining large-request issue is estimated to take one working day.
+**Progress update**
+
+- **Completed** — Fixed the IDE tool-call error.
+- **Remaining** — Large IDE requests still fail near the supported limit.
+- **Next steps** — Fix the issue and retest in the IDE. Estimated effort is one working day.
