@@ -1,0 +1,4 @@
+interface:
+  display_name: "Azure DevOps AI Deployment"
+  short_description: "Draft AI deployment tasks and PM updates"
+  default_prompt: "Use $ado-ai-deployment to turn these notes into an Azure DevOps task or a short project manager update."
