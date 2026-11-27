@@ -10,18 +10,14 @@ Use the user's notes and any supplied work item or project template. Return the 
 ## Azure DevOps task
 
 - **Title** — Start with a verb and name the deliverable. Include the environment when it affects scope.
-- **Description** — Write for the IT project manager. Use up to four short lines, one per applicable label.
-  - **Scope** — State what needs to be delivered and, if useful, why.
-  - **Completed** — State the confirmed result or milestone reached. Use “Not started” only when confirmed and omit this line when progress is unknown.
-  - **Remaining** — State the work or verification still needed. Include a dependency or decision here when it affects delivery.
-  - **Expected completion** — Give the supplied target date, time remaining, or estimate range. Label an estimate and keep any condition that affects it. Distinguish work effort from elapsed time. Use “Estimate pending” when timing is relevant and unavailable.
+- **Description** — In one or two plain-language sentences, state what the task will deliver and why it matters when useful. Keep this field limited to the task scope. Put completed work, remaining work, estimates, and target dates in a separate update when requested. Leave out all progress and timing information even when the user's notes include it.
 - Include a separate acceptance criteria field only when requested or required by the project template. Use one to three observable checks.
 
-Default to one task. Split work when deliverables can be assigned, verified, or scheduled independently. Keep the Description focused on what affects delivery. Link to supplied technical material for commands, logs, and configuration details. Include a technical constraint in the Description when it changes scope, progress, or timing.
+Default to one task. Split work when deliverables can be assigned, verified, or scheduled independently. Keep the Description focused on what affects delivery. Link to supplied technical material for commands, logs, and configuration details. Include a technical constraint in the Description only when it defines the scope.
 
 ## Project manager update
 
-Write two to four sentences or short bullets. Lead with confirmed progress and its effect on delivery. State the next milestone or verification step and include its expected timing when available. Include a blocker, decision needed, or schedule impact only when known and relevant. Use dates and owners from the notes. For an existing task comment, focus on what changed since the last update.
+When asked for a status update, write two to four sentences or short bullets separate from the Azure DevOps Description. Lead with confirmed progress and its effect on delivery. State the next milestone or verification step and include its expected timing when available. Label estimates and retain any dependencies that affect timing. Include a blocker, decision needed, or schedule impact only when known and relevant. Use dates and owners from the notes. For an existing task comment, focus on what changed since the last update.
 
 ## Accuracy and scope
 
@@ -34,12 +30,8 @@ Input — The IDE tool-call error is fixed. Large requests still fail near the s
 **Title**  
 Fix failures on large IDE requests
 
-**Description**
-
-- **Scope** — Make large IDE requests work reliably within the supported limit.
-- **Completed** — Fixed the IDE tool-call error.
-- **Remaining** — Fix the near-limit failures and verify that large requests complete in the IDE.
-- **Expected completion** — Estimated one working day to fix and retest.
+**Description**  
+Resolve failures on large IDE requests so developers can use the full supported input limit.
 
 **PM update**  
 The IDE tool-call error is fixed. Fixing and retesting the remaining large-request issue is estimated to take one working day.
